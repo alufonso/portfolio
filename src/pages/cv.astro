@@ -33,7 +33,7 @@ const url = (v: string) => (/^[a-z]+:\/\//i.test(v) ? v : `https://${v}`);
       {profile.work_experience.map((w) => (
         <article>
           <h3>{w.title}, {w.company}</h3>
-          <p class="meta">{w.duration} · {w.type}</p>
+          <p class="meta">{[w.duration, w.type, w.location].filter(Boolean).join(' · ')}</p>
           <ul>{w.bullets.map((x) => <li>{x}</li>)}</ul>
           {w.tech.length > 0 && <p class="meta">Tech: {w.tech.join(', ')}</p>}
         </article>

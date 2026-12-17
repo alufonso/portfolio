@@ -18,6 +18,15 @@ describe('profile', () => {
     p.work_experience[0].type = 'Freelance';
     expect(() => parseProfile(p)).toThrow();
   });
+  it('work location is optional but never blank', () => {
+    const p = clone();
+    delete p.work_experience[0].location;
+    expect(() => parseProfile(p)).not.toThrow();
+    p.work_experience[0].location = '   ';
+    expect(() => parseProfile(p)).toThrow();
+    expect(profile.work_experience.filter((w) => w.location === 'Remote').map((w) => w.company))
+      .toEqual(['Petak-app', 'Haloop.AI']);
+  });
   it('every project slug is unique and url-safe', () => {
     const slugs = profile.projects.map((p) => p.slug);
     expect(new Set(slugs).size).toBe(slugs.length);

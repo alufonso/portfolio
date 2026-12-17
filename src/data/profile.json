@@ -85,6 +85,7 @@
       "company": "Petak-app",
       "duration": "Oct 2026 - Present",
       "type": "Contract",
+      "location": "Remote",
       "bullets": [
         "Built features end to end across the mobile app (React Native/Expo), website (Cloudflare Pages + Workers, D1), internal tools (Node.js on Google Cloud Run) and backend (TypeScript, Hono, PostgreSQL).",
         "Shaped how the AI assistants behave in conversation, including personalisation and onboarding.",
@@ -111,6 +112,7 @@
       "company": "Haloop.AI",
       "duration": "Sep 2026 - Nov 2026",
       "type": "Contract",
+      "location": "Remote",
       "bullets": [
         "Built AI features on the assistant's LangGraph runtime, including turning imported WhatsApp chats into saved moments and reminders, with better accuracy, reliability and privacy.",
         "Built features end to end across the mobile app (Flutter), website and admin dashboard (Next.js), and backend services (TypeScript on Google Cloud Run, Supabase/PostgreSQL).",

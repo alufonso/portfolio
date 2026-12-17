@@ -18,6 +18,7 @@ export const ProfileSchema = z.object({
   work_experience: z.array(z.object({
     title: z.string(), company: z.string(), duration: z.string(),
     type: z.enum(['Apprenticeship', 'Contract', 'Internship', 'Part-time', 'Full-time']),
+    location: z.string().trim().min(1).optional(), // e.g. "Remote"
     tech: z.array(z.string()), bullets,
   }).strict()),
   org_experience: z.array(z.object({

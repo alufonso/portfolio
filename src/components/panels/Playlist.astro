@@ -7,7 +7,7 @@ import { profile } from '../../data/profile';
   {profile.work_experience.map((w, i) => (
     <article data-item={i} class="px-corners px-shadow">
       <h3>{w.title} — {w.company}</h3>
-      <p class="meta">{w.duration} · {w.type}</p>
+      <p class="meta">{[w.duration, w.type, w.location].filter(Boolean).join(' · ')}</p>
       <div class="detail">
         <ul>{w.bullets.map((x) => <li>{x}</li>)}</ul>
         <ul class="chips">{w.tech.map((t) => <li class="px-corners">{t}</li>)}</ul>
